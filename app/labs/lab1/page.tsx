@@ -20,7 +20,7 @@ export default function Lab1() {
       <h3>Repositories</h3>
       <ul>
         <li>
-          <a href="https://github.com/YOUR_USERNAME/kambaz-next-js" target="_blank">
+          <a href="https://github.com/Docs-4/kambaz-next-js" target="_blank">
             Kambaz Next.js Repo
           </a>
         </li>
